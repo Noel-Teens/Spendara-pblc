@@ -1,0 +1,50 @@
+﻿Analyzing mobile_app...                                         
+
+   info - 'background' is deprecated and shouldn't be used. Use surface instead. This feature was deprecated after v3.18.0-0.1.pre - lib\core\config\app_theme.dart:36:7 - deprecated_member_use
+   info - 'background' is deprecated and shouldn't be used. Use surface instead. This feature was deprecated after v3.18.0-0.1.pre - lib\core\config\app_theme.dart:145:7 - deprecated_member_use
+   info - 'value' is deprecated and shouldn't be used. Use component accessors like .r or .g, or toARGB32 for an explicit conversion - lib\core\utils\color_utils.dart:9:57 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\ai_assistant\presentation\screens\ai_chat_screen.dart:440:35 - deprecated_member_use
+   info - Unnecessary use of multiple underscores - lib\features\ai_assistant\presentation\screens\ai_chat_screen.dart:507:20 - unnecessary_underscores
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\ai_assistant\presentation\screens\ai_hub_screen.dart:45:52 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\ai_assistant\presentation\screens\ai_hub_screen.dart:57:43 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\ai_assistant\presentation\screens\ai_hub_screen.dart:79:43 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\ai_assistant\presentation\screens\ai_hub_screen.dart:212:43 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\ai_assistant\presentation\screens\ai_insights_screen.dart:109:50 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\ai_assistant\presentation\screens\ai_insights_screen.dart:183:49 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\ai_assistant\presentation\screens\budget_recommendations_screen.dart:143:48 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\ai_assistant\presentation\screens\budget_recommendations_screen.dart:157:43 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\ai_assistant\presentation\screens\budget_recommendations_screen.dart:191:39 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\ai_assistant\presentation\screens\budget_recommendations_screen.dart:369:37 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\dashboard\presentation\screens\dashboard_home.dart:375:52 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\dashboard\presentation\screens\dashboard_screen.dart:54:46 - deprecated_member_use
+warning - Unnecessary cast - lib\features\dashboard\presentation\screens\expenses_list_screen.dart:52:24 - unnecessary_cast
+warning - Unnecessary cast - lib\features\dashboard\presentation\screens\expenses_list_screen.dart:53:26 - unnecessary_cast
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\dashboard\presentation\screens\expenses_list_screen.dart:184:64 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\dashboard\presentation\screens\expenses_list_screen.dart:341:47 - deprecated_member_use
+   info - 'value' is deprecated and shouldn't be used. Use initialValue instead. This will set the initial value for the form field. This feature was deprecated after v3.33.0-1.0.pre - lib\features\expenses\presentation\screens\add_expense_screen.dart:225:23 - deprecated_member_use
+   info - 'value' is deprecated and shouldn't be used. Use initialValue instead. This will set the initial value for the form field. This feature was deprecated after v3.33.0-1.0.pre - lib\features\expenses\presentation\screens\add_expense_screen.dart:273:23 - deprecated_member_use
+   info - Use interpolation to compose strings and values - lib\features\expenses\presentation\screens\confirm_scan_screen.dart:141:13 - prefer_interpolation_to_compose_strings
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\expenses\presentation\screens\confirm_scan_screen.dart:197:64 - deprecated_member_use
+   info - 'value' is deprecated and shouldn't be used. Use initialValue instead. This will set the initial value for the form field. This feature was deprecated after v3.33.0-1.0.pre - lib\features\expenses\presentation\screens\confirm_scan_screen.dart:275:23 - deprecated_member_use
+   info - Unnecessary use of 'toList' in a spread - lib\features\expenses\presentation\screens\confirm_scan_screen.dart:353:26 - unnecessary_to_list_in_spreads
+   info - The 'child' argument should be last in widget constructor invocations - lib\features\expenses\presentation\screens\confirm_scan_screen.dart:404:23 - sort_child_properties_last
+warning - Unused import: '../../../../core/services/category_service.dart' - lib\features\expenses\presentation\screens\scan_screen.dart:5:8 - unused_import
+warning - Unused import: '../../../../core/utils/color_utils.dart' - lib\features\expenses\presentation\screens\scan_screen.dart:6:8 - unused_import
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\expenses\presentation\screens\scan_screen.dart:244:58 - deprecated_member_use
+
+flutter : 31 issues found. 
+(ran in 2.4s)
+At line:1 char:1
++ flutter analyze --no-pub 
+2>&1 | Out-File -FilePath 
+analyze_output.txt ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~
+    + CategoryInfo         
+     : NotSpecified: (31   
+  issues found. (ran in    
+ 2.4s):String) [], Remo    
+teException
+    + FullyQualifiedErrorI 
+   d : NativeCommandError
+ 

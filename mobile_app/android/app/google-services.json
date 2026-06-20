@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "601337873762",
+    "project_id": "spendara-93364",
+    "storage_bucket": "spendara-93364.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:601337873762:android:703998398dd675c870183b",
+        "android_client_info": {
+          "package_name": "com.example.mobile_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD9RCSx3h-SedqTwT-mIzxnVlzznpgA3s4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

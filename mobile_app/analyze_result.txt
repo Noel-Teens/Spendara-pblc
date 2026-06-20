@@ -1,0 +1,25 @@
+﻿Analyzing dashboard_screen.dart...                              
+
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\dashboard\presentation\screens\dashboard_screen.dart:59:52 - deprecated_member_use
+
+flutter : 1 issue 
+found. (ran in 22.9s)
+At line:1 char:1
++ flutter analyze 
+--no-pub lib/features/d
+ashboard/presentation/s
+creens/ ...
++ ~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~
+~~
+    + CategoryInfo     
+         : 
+NotSpecified: (1 i    
+ssue found. (ran in 22 
+   .9s):String) [], 
+Remot    eException
+    + 
+FullyQualifiedErrorI   
+ d : NativeCommandError
+ 

@@ -1,0 +1,13 @@
+﻿Analyzing notification_service.dart...                          
+
+  error - The named parameter 'settings' is required, but there's no corresponding argument - lib\core\services\notification_service.dart:34:43 - missing_required_argument
+  error - Too many positional arguments: 0 expected, but 1 found - lib\core\services\notification_service.dart:34:54 - extra_positional_arguments_could_be_named
+  error - The named parameter 'id' is required, but there's no corresponding argument - lib\core\services\notification_service.dart:46:43 - missing_required_argument
+  error - The named parameter 'notificationDetails' is required, but there's no corresponding argument - lib\core\services\notification_service.dart:46:43 - missing_required_argument
+  error - The named parameter 'scheduledDate' is required, but there's no corresponding argument - lib\core\services\notification_service.dart:46:43 - missing_required_argument
+  error - Too many positional arguments: 0 expected, but 5 found - lib\core\services\notification_service.dart:47:7 - extra_positional_arguments_could_be_named
+  error - The named parameter 'uiLocalNotificationDateInterpretation' isn't defined - lib\core\services\notification_service.dart:62:7 - undefined_named_parameter
+  error - Undefined name 'UILocalNotificationDateInterpretation' - lib\core\services\notification_service.dart:63:11 - undefined_identifier
+  error - The named parameter 'id' is required, but there's no corresponding argument - lib\core\services\notification_service.dart:68:43 - missing_required_argument
+  error - Too many positional arguments: 0 expected, but 1 found - lib\core\services\notification_service.dart:68:50 - extra_positional_arguments_could_be_named
+
